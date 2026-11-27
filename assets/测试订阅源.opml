@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>拾阅测试订阅源</title>
+  </head>
+  <body>
+    <outline text="中文资讯" title="中文资讯">
+      <outline type="rss" text="少数派" title="少数派" xmlUrl="https://sspai.com/feed" htmlUrl="https://sspai.com/" />
+      <outline type="rss" text="BBC 中文" title="BBC 中文" xmlUrl="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml" htmlUrl="https://www.bbc.com/zhongwen/trad" />
+    </outline>
+    <outline text="技术与产品" title="技术与产品">
+      <outline type="rss" text="GitHub Blog" title="GitHub Blog" xmlUrl="https://github.blog/feed/" htmlUrl="https://github.blog/" />
+      <outline type="rss" text="The Verge" title="The Verge" xmlUrl="https://www.theverge.com/rss/index.xml" htmlUrl="https://www.theverge.com/" />
+      <outline type="rss" text="Ars Technica" title="Ars Technica" xmlUrl="https://feeds.arstechnica.com/arstechnica/index" htmlUrl="https://arstechnica.com/" />
+      <outline type="rss" text="Apple Developer News" title="Apple Developer News" xmlUrl="https://developer.apple.com/news/rss/news.rss" htmlUrl="https://developer.apple.com/news/" />
+    </outline>
+    <outline text="科学" title="科学">
+      <outline type="rss" text="NASA" title="NASA" xmlUrl="https://www.nasa.gov/feed/" htmlUrl="https://www.nasa.gov/" />
+    </outline>
+  </body>
+</opml>

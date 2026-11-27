@@ -1,0 +1,30 @@
+[package]
+name = "warm-reader"
+version = "0.1.0"
+description = "A calm, local-first RSS reader"
+authors = ["Warm Reader"]
+edition = "2021"
+
+[lib]
+name = "warm_reader_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "gzip", "brotli", "deflate"] }
+feed-rs = "2"
+chrono = { version = "0.4", features = ["serde"] }
+url = "2"
+quick-xml = "0.37"
+thiserror = "2"
+scraper = "0.27"
+imagesize = { version = "0.15", default-features = false, features = ["png", "jpeg", "webp"] }
+tokio = { version = "1", features = ["sync"] }
